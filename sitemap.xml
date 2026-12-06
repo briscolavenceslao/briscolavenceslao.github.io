@@ -1,9 +1,51 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
-  <url><loc>https://www.briscolavenceslao.it/</loc><lastmod>2026-12-06</lastmod><priority>1.0</priority></url>
-  <url><loc>https://www.briscolavenceslao.it/regolamento/</loc><lastmod>2026-12-06</lastmod><priority>0.8</priority></url>
-  <url><loc>https://www.briscolavenceslao.it/tutorial/</loc><lastmod>2026-12-06</lastmod><priority>0.8</priority></url>
-  <url><loc>https://www.briscolavenceslao.it/archivio/</loc><lastmod>2026-12-06</lastmod><priority>0.8</priority></url>
-  <url><loc>https://www.briscolavenceslao.it/giocatori/</loc><lastmod>2026-12-06</lastmod><priority>0.8</priority></url>
-  <url><loc>https://www.briscolavenceslao.it/torneo/</loc><lastmod>2026-12-06</lastmod><priority>0.8</priority></url>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:xhtml="http://www.w3.org/1999/xhtml">
+  <url><loc>https://www.briscolavenceslao.it/</loc><lastmod>2026-12-06</lastmod><priority>1.0</priority>
+    <xhtml:link rel="alternate" hreflang="it" href="https://www.briscolavenceslao.it/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.briscolavenceslao.it/en/"/>
+  </url>
+  <url><loc>https://www.briscolavenceslao.it/regolamento/</loc><lastmod>2026-12-06</lastmod><priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="it" href="https://www.briscolavenceslao.it/regolamento/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.briscolavenceslao.it/en/rules/"/>
+  </url>
+  <url><loc>https://www.briscolavenceslao.it/tutorial/</loc><lastmod>2026-12-06</lastmod><priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="it" href="https://www.briscolavenceslao.it/tutorial/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.briscolavenceslao.it/en/tutorial/"/>
+  </url>
+  <url><loc>https://www.briscolavenceslao.it/archivio/</loc><lastmod>2026-12-06</lastmod><priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="it" href="https://www.briscolavenceslao.it/archivio/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.briscolavenceslao.it/en/archive/"/>
+  </url>
+  <url><loc>https://www.briscolavenceslao.it/giocatori/</loc><lastmod>2026-12-06</lastmod><priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="it" href="https://www.briscolavenceslao.it/giocatori/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.briscolavenceslao.it/en/players/"/>
+  </url>
+  <url><loc>https://www.briscolavenceslao.it/torneo/</loc><lastmod>2026-12-06</lastmod><priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="it" href="https://www.briscolavenceslao.it/torneo/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.briscolavenceslao.it/en/tournament/"/>
+  </url>
+  <url><loc>https://www.briscolavenceslao.it/en/</loc><lastmod>2026-12-06</lastmod><priority>1.0</priority>
+    <xhtml:link rel="alternate" hreflang="it" href="https://www.briscolavenceslao.it/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.briscolavenceslao.it/en/"/>
+  </url>
+  <url><loc>https://www.briscolavenceslao.it/en/rules/</loc><lastmod>2026-12-06</lastmod><priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="it" href="https://www.briscolavenceslao.it/regolamento/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.briscolavenceslao.it/en/rules/"/>
+  </url>
+  <url><loc>https://www.briscolavenceslao.it/en/tutorial/</loc><lastmod>2026-12-06</lastmod><priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="it" href="https://www.briscolavenceslao.it/tutorial/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.briscolavenceslao.it/en/tutorial/"/>
+  </url>
+  <url><loc>https://www.briscolavenceslao.it/en/archive/</loc><lastmod>2026-12-06</lastmod><priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="it" href="https://www.briscolavenceslao.it/archivio/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.briscolavenceslao.it/en/archive/"/>
+  </url>
+  <url><loc>https://www.briscolavenceslao.it/en/players/</loc><lastmod>2026-12-06</lastmod><priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="it" href="https://www.briscolavenceslao.it/giocatori/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.briscolavenceslao.it/en/players/"/>
+  </url>
+  <url><loc>https://www.briscolavenceslao.it/en/tournament/</loc><lastmod>2026-12-06</lastmod><priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="it" href="https://www.briscolavenceslao.it/torneo/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.briscolavenceslao.it/en/tournament/"/>
+  </url>
 </urlset>
