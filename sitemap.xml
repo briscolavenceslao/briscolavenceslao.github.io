@@ -5,6 +5,11 @@
     <xhtml:link rel="alternate" hreflang="en" href="https://www.briscolavenceslao.it/en/"/>
     <xhtml:link rel="alternate" hreflang="fr" href="https://www.briscolavenceslao.it/fr/"/>
   </url>
+  <url><loc>https://www.briscolavenceslao.it/origini/</loc><lastmod>2026-12-06</lastmod><priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="it" href="https://www.briscolavenceslao.it/origini/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.briscolavenceslao.it/en/origins/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://www.briscolavenceslao.it/fr/origines/"/>
+  </url>
   <url><loc>https://www.briscolavenceslao.it/regolamento/</loc><lastmod>2026-12-06</lastmod><priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="it" href="https://www.briscolavenceslao.it/regolamento/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://www.briscolavenceslao.it/en/rules/"/>
@@ -35,6 +40,11 @@
     <xhtml:link rel="alternate" hreflang="en" href="https://www.briscolavenceslao.it/en/"/>
     <xhtml:link rel="alternate" hreflang="fr" href="https://www.briscolavenceslao.it/fr/"/>
   </url>
+  <url><loc>https://www.briscolavenceslao.it/en/origins/</loc><lastmod>2026-12-06</lastmod><priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="it" href="https://www.briscolavenceslao.it/origini/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.briscolavenceslao.it/en/origins/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://www.briscolavenceslao.it/fr/origines/"/>
+  </url>
   <url><loc>https://www.briscolavenceslao.it/en/rules/</loc><lastmod>2026-12-06</lastmod><priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="it" href="https://www.briscolavenceslao.it/regolamento/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://www.briscolavenceslao.it/en/rules/"/>
@@ -64,6 +74,11 @@
     <xhtml:link rel="alternate" hreflang="it" href="https://www.briscolavenceslao.it/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://www.briscolavenceslao.it/en/"/>
     <xhtml:link rel="alternate" hreflang="fr" href="https://www.briscolavenceslao.it/fr/"/>
+  </url>
+  <url><loc>https://www.briscolavenceslao.it/fr/origines/</loc><lastmod>2026-12-06</lastmod><priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="it" href="https://www.briscolavenceslao.it/origini/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.briscolavenceslao.it/en/origins/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://www.briscolavenceslao.it/fr/origines/"/>
   </url>
   <url><loc>https://www.briscolavenceslao.it/fr/regles/</loc><lastmod>2026-12-06</lastmod><priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="it" href="https://www.briscolavenceslao.it/regolamento/"/>
